@@ -1,0 +1,6 @@
+To-Do List Entries Folder
+==========================
+
+This folder is the default storage location for to-do lists created by users.
+this folder serves as the default destination when saving new lists using this application.
+TO-DO-LIST ENTRIES MUST BE SAVED HERE 
